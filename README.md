@@ -70,7 +70,7 @@ Open http://localhost:3000 to see the landing page. Visit http://localhost:3000/
 
 ## Embedding
 
-### Method 1: Script tag (any HTML site)
+### Method: Script tag (any HTML site)
 
 ```html
 <div id="verbi"
@@ -87,22 +87,6 @@ Open http://localhost:3000 to see the landing page. Visit http://localhost:3000/
 | `data-page-title` | Page title shown in the admin panel | `document.title` |
 | `data-site` | Site namespace for multi-tenancy | `"default"` |
 | `data-server` | Verbi server URL | — (required) |
-
-### Method 2: React component (Next.js / React)
-
-```bash
-npm install verbi
-```
-
-```tsx
-import VerbiEmbed from "verbi/components/VerbiEmbed";
-
-<VerbiEmbed
-  server="https://comments.yourdomain.com"
-  pageKey="/post/hello"
-  pageTitle="Hello World"
-/>
-```
 
 ## Admin Dashboard
 
